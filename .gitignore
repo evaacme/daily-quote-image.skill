@@ -1,0 +1,49 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# 输出文件（不提交生成的图片）
+output/*.png
+output/*.jpg
+output/*.jpeg
+output/*.log
+output/cron.log
+output/cron_error.log
+
+# 日志文件
+logs/
+*.log
+
+# 临时文件
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+*.atom/
+
+# 大字体文件（可选：如果 GitHub 不允许大文件，取消注释）
+# assets/fonts/*.ttf
+# assets/fonts/*.otf
+# assets/fonts/*.TTF
+# assets/fonts/*.OTF
+
+# 注意：MaShanZheng-Regular.ttf (5.6MB) 和 FZXiaoZhuanTi.ttf (300KB) 
+# 如果推送失败，需要删除上面的注释或使用 Git LFS
